@@ -1,0 +1,8 @@
+## Interface: 20504
+## Title: |cFF4D9FFFGearShift|r
+## Notes: Quick gear set switcher with two configurable sets
+## Version: 1.0.0
+## Author: GearShift
+## SavedVariables: GearShiftDB
+
+GearShift.lua
